@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+</head>
+<body>
+  <h1>Kirjautuminen</h1>
+
+  <% if (message) { %>
+    <p style="color: red;"><%= message %></p>
+  <% } %>
+
+  <form method="POST" action="/login">
+    <label>
+      Käyttäjätunnus:
+      <input name="username" placeholder="Username">
+    </label>
+
+    <br><br>
+
+    <label>
+      Salasana:
+      <input type="password" name="password" placeholder="Password">
+    </label>
+
+    <br><br>
+
+    <button type="submit">Kirjaudu</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <title>Rekisteröityminen</title>
+</head>
+<body>
+  <h1>Luo uusi käyttäjä</h1>
+
+  <% if (message) { %>
+    <p style="color: red;"><%= message %></p>
+  <% } %>
+
+  <form method="POST" action="/register">
+    <label>
+      Käyttäjätunnus:
+      <input name="username" placeholder="Username" required>
+    </label>
+
+    <br><br>
+
+    <label>
+      Salasana:
+      <input type="password" name="password" placeholder="Password" required>
+    </label>
+
+    <br><br>
+
+    <button type="submit">Rekisteröidy</button>
+  </form>
+
+  <br>
+  <a href="/">Takaisin kirjautumiseen</a>
+</body>
+</html>
